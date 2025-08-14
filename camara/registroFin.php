@@ -1,0 +1,12 @@
+<?php
+
+include("../conexion.php");
+
+$username = $_POST['username'];
+
+
+$cursor = mysqli_query($link, "UPDATE `usuarios` SET `fecha_fin` = NOW() WHERE `usuario` = '$username'");
+
+echo 'Insertado';
+echo '<script> alert("insertado"); </script>';
+?>

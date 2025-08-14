@@ -1,0 +1,129 @@
+.navbar-default{
+  background-color: #fff;
+  border-color: #fff;
+}
+.nav{
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.collapse {
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.navbar{
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.navbar-nav {
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.navbar-collapse{
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.navbar-toggle{
+  background-color: #fff;
+  border-color: #fff;
+}
+
+.navbar-header{
+  background-color: #fff;
+  border-color: #fff;
+}
+
+/*.container-fluid{
+  background-color: #fff;
+  border-color: #fff;
+}*/
+
+.navbar-default .navbar-brand {
+  color: #3a4c77;
+}
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #f2f607;
+}
+.navbar-default .navbar-text {
+  color: #3a4c77;
+}
+.navbar-default .navbar-nav > li > a {
+  color: #3a4c77;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+  color: #f2f607;
+}
+.navbar-default .navbar-nav > li > .dropdown-menu {
+  background-color: #fff;
+}
+.navbar-default .navbar-nav > li > .dropdown-menu > li > a {
+  color: #3a4c77;
+}
+.navbar-default .navbar-nav > li > .dropdown-menu > li > a:hover,
+.navbar-default .navbar-nav > li > .dropdown-menu > li > a:focus {
+  color: #f2f607;
+  background-color: #fff;
+}
+.navbar-default .navbar-nav > li > .dropdown-menu > li > .divider {
+  background-color: #fff;
+}
+.navbar-default .navbar-nav .open .dropdown-menu > .active > a,
+.navbar-default .navbar-nav .open .dropdown-menu > .active > a:hover,
+.navbar-default .navbar-nav .open .dropdown-menu > .active > a:focus {
+  color: #f2f607;
+  background-color: #fff;
+}
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: #f2f607;
+  background-color: #fff;
+}
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  color: #f2f607;
+  background-color: #fff;
+}
+.navbar-default .navbar-toggle {
+  border-color: #fff;
+}
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #fff;
+}
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #3a4c77;
+}
+.navbar-default .navbar-collapse,
+.navbar-default .navbar-form {
+  border-color: #3a4c77;
+}
+.navbar-default .navbar-link {
+  color: #3a4c77;
+}
+.navbar-default .navbar-link:hover {
+  color: #f2f607;
+}
+
+@media (max-width: 767px) {
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a {
+    color: #3a4c77;
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > li > a:focus {
+    color: #f2f607;
+  }
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:hover,
+  .navbar-default .navbar-nav .open .dropdown-menu > .active > a:focus {
+    color: #f2f607;
+    background-color: #fff;
+  }
+}

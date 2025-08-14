@@ -1,0 +1,80 @@
+.pad{
+    padding:10%;
+}
+
+.marb{
+    margin-bottom:20px;	
+}
+
+.backgroundCol{
+    background-color:#2ECCFA;
+}
+
+.botCol{
+    background-color:white;	
+}
+
+.marg{	
+    margin-left:-35%;
+}
+
+.margr{
+    margin-right:38%;
+}
+
+#marq{
+    margin-left:20%;
+    margin-right:20%;
+}
+
+#imScottVExtra{
+    margin-left:-35%;
+    margin-right:30%;
+}
+
+#imSPC{
+    margin-left:-35%;
+    margin-right:56%;
+}
+
+#imCyV{
+    margin-left:-20%;
+    margin-right:39%;
+}
+
+#carrusel{
+    padding-bottom:100px;
+}
+
+.stroke {
+    text-align:center; 
+    color: #000;
+    background: #DA251D;
+    font-family: impact;
+    font-size: 36px;
+    line-height: 70%;
+    letter-spacing: 4px;
+    text-shadow: -2px -2px 0px #fff, 2px -2px 0px #fff, -2px 2px 0px #fff, 2px 2px 0px #fff;
+}
+
+.strokeFunny {
+    text-align:center; 
+    color: #000;
+    background: #fff;
+    font-family: impact;
+    font-size: 36px;
+    line-height: 70%;
+    letter-spacing: 4px;
+    text-shadow: -2px -2px 0px #fff, 2px -2px 0px #fff, -2px 2px 0px #fff, 2px 2px 0px #fff;
+}
+
+.strokeText {
+    text-align:center; 
+    color: #000;
+    background: #DA251D;
+    font-family: impact;
+    font-size: 12px;
+    line-height: 70%;
+    letter-spacing: 4px;
+    text-shadow: -2px -2px 0px #fff, 2px -2px 0px #fff, -2px 2px 0px #fff, 2px 2px 0px #fff;
+}
